@@ -1,3 +1,4 @@
+- 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
 ## 18/11/2026: Etapa 1.6a — Demo local da Serena, vitrine B2B, CSP e workflow de deploy
