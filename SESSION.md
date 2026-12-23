@@ -1,6 +1,11 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 23/12/2026: fontes servidas pelo próprio app
+- Fontes do Google agora são servidas pelo próprio app (`src/fontes/`, importadas no `main`). O navegador não abre mais conexão com o Google para mostrar o texto, e a fonte de leitura é pré-carregada.
+- Para trocar ou acrescentar fonte: `infra/fontes/fontes-locais.mjs` no Cérebro.
+- Teste: aberto no navegador em 390 px, fontes carregadas e nenhuma chamada ao Google.
+
 ## 18/11/2026: Etapa 1.6a — Demo local da Serena, vitrine B2B, CSP e workflow de deploy
 
 - **Problema:**
