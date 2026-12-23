@@ -1,6 +1,13 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 23/12/2026: site pré-gerado e demonstrações com fontes próprias
+- "/" e "/apps" saem do build com o texto já no HTML: `npm run build` faz o site, a versão de servidor (`src/entry-server.tsx`) e roda `scripts/pre-gerar.mjs`. O navegador só assume a página (`hydrateRoot`).
+- Rota nova: incluir em `scripts/pre-gerar.mjs`. Rota que não existe recebe `casca.html` (vazia) e o React mostra o 404.
+- Nada de `window`, `document` ou `localStorage` fora de `useEffect`: quebra a pré-geração.
+- As 11 páginas de `public/` (demos, Odontolaf e gerador) usam fontes próprias. O que ainda chama o Google em três demos é o mapa embutido.
+- Teste: "/", "/apps" e 404 em 390 e 1440 px, com e sem JavaScript, sem erro; regras do nginx conferidas num contêiner.
+
 ## 23/12/2026: fontes servidas pelo próprio app
 - Fontes do Google agora são servidas pelo próprio app (`src/fontes/`, importadas no `main`). O navegador não abre mais conexão com o Google para mostrar o texto, e a fonte de leitura é pré-carregada.
 - Para trocar ou acrescentar fonte: `infra/fontes/fontes-locais.mjs` no Cérebro.

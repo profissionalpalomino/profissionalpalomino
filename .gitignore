@@ -47,3 +47,4 @@ deploy.tar.gz
 .tmp/
 __pycache__/
 graphify-out/
+.ssr/
