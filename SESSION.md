@@ -1,6 +1,13 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 24/12/2026: portfólio v3, aguardando o ok do Rodrigo (branch `portfolio-v3`, só em localhost)
+- Evolução do visual claro (Gabarito, grafite, vermelho só no botão). A home usa telas reais no lugar dos painéis inventados. Código em `src/v3/`; imagens em `public/trabalhos/`.
+- Saíram os depoimentos sem nome; entraram três avaliações públicas do Google (consulta de 27/10/2026).
+- `/demos/gestao-barbearia/` é o build do `cadeira-cheia` com `--base /demos/gestao-barbearia/`, sem a pasta `proposta`. O endereço próprio do sistema responde 502 porque está desligado na VPS.
+- Teste: build, tipos, eslint, vitest, 320 a 1920 px sem rolagem lateral, sem JavaScript, teclado nas abas e links internos.
+- **Próximos:** ok do Rodrigo; confirmar o uso do nome da Paulín Baterias; juntar na `main` (publica sozinho) e apagar os componentes antigos de `src/components/` que ficaram sem uso.
+
 ## 24/12/2026: fonte Gabarito no visual atual
 - Pedido do Rodrigo: a mesma letra dos outros apps. Só a fonte mudou (textos, títulos e números); layout, cores e textos iguais.
 - Saíram DM Sans, DM Mono e Archivo de `src/fontes/`. Os tokens `--pal-font-*` são sobrescritos no `src/index.css`. Exceção ao Design System v2.

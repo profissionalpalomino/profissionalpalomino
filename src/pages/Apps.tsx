@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { ArrowUpRight, MapPin, Search, Download, MessageCircle, Star, Monitor, Repeat, Clock } from "lucide-react";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import Navbar from "@/v3/Topo";
+import { Rodape as Footer } from "@/v3/Resto";
 import AnimatedSection from "@/components/AnimatedSection";
 import { initTracker } from "@/lib/tracker";
 
