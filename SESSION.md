@@ -6,7 +6,7 @@
 - Saíram os depoimentos sem nome; entraram três avaliações públicas do Google (consulta de 27/10/2026).
 - `/demos/gestao-barbearia/` é o build do `cadeira-cheia` com `--base /demos/gestao-barbearia/`, sem a pasta `proposta`. O endereço próprio do sistema responde 502 porque está desligado na VPS.
 - Teste: build, tipos, eslint, vitest, 320 a 1920 px sem rolagem lateral, sem JavaScript, teclado nas abas e links internos.
-- **Próximos:** confirmar com o Rodrigo a autorização da Paulín Baterias para aparecer com o nome; apagar os componentes antigos de `src/components/` que ficaram sem uso.
+- **Próximos:** a Paulín Baterias autorizou o uso do nome e a cidade foi corrigida para Contagem, MG (24/12/2026). Falta só apagar os componentes antigos de `src/components/` que ficaram sem uso.
 
 ## 24/12/2026: fonte Gabarito no visual atual
 - Pedido do Rodrigo: a mesma letra dos outros apps. Só a fonte mudou (textos, títulos e números); layout, cores e textos iguais.

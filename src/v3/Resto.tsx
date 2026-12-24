@@ -33,7 +33,7 @@ export const Quem = () => (
       <img className="entra" src="/trabalhos/rodrigo.webp" width={1000} height={1250} loading="lazy" alt="Rodrigo Palomino sorrindo, de braços cruzados" />
       <div>
         <h2 className="entra">Quem atende é quem programa</h2>
-        <p className="quem-frase entra">Sou o Rodrigo Palomino, de Lagoa Santa. Trabalho há 8 anos com clientes e dados em banco e empresa de tecnologia, e levo isso para o pequeno negócio.</p>
+        <p className="quem-frase entra">Sou o Rodrigo Palomino, de Contagem. Trabalho há 8 anos com clientes e dados em banco e empresa de tecnologia, e levo isso para o pequeno negócio.</p>
         <ol className="passos">
           <li className="entra"><strong>15 minutos de conversa</strong>Você conta a rotina e o que mais atrasa o seu dia.</li>
           <li className="entra"><strong>Uma demonstração funcionando</strong>Você mexe nela antes de fechar qualquer coisa.</li>
@@ -105,7 +105,7 @@ export const Rodape = () => (
         <a className="btn btn-escuro" href={AGENDA_URL} {...fora}>Agendar 15 minutos</a>
       </div>
       <div className="rodape-base">
-        <span>Palomino Tech, Lagoa Santa, MG</span>
+        <span>Palomino Tech, Contagem, MG</span>
         <nav aria-label="Contatos">
           <a href={`mailto:${EMAIL}`}>E-mail</a>
           <a href="https://instagram.com/palominotech" {...fora}>Instagram</a>

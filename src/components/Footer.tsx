@@ -22,7 +22,7 @@ const Footer = () => {
               PALOMINO <span className="text-muted-foreground font-normal">TECH</span>
             </span>
             <p className="font-sans text-[11px] text-[var(--pal-text-faint)]">
-              Sistemas e automações sob medida · Lagoa Santa, MG
+              Sistemas e automações sob medida · Contagem, MG
             </p>
           </div>
         </div>
