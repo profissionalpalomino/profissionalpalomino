@@ -1,6 +1,14 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 24/12/2026: fonte Gabarito no visual atual
+- Pedido do Rodrigo: a mesma letra dos outros apps. Só a fonte mudou (textos, títulos e números); layout, cores e textos iguais.
+- Saíram DM Sans, DM Mono e Archivo de `src/fontes/`. Os tokens `--pal-font-*` são sobrescritos no `src/index.css`. Exceção ao Design System v2.
+- As demonstrações em `public/demos/` ficaram com a fonte própria de cada uma.
+- Teste: build e navegador em 360, 430, 768 e 1440 px, sem erro, sem rolagem lateral e sem chamada ao Google.
+- O redesenho recusado segue parado na branch `visual-novo`.
+- **Próximos:** nada pendente desta frente.
+
 ## 23/12/2026: site pré-gerado e demonstrações com fontes próprias
 - "/" e "/apps" saem do build com o texto já no HTML: `npm run build` faz o site, a versão de servidor (`src/entry-server.tsx`) e roda `scripts/pre-gerar.mjs`. O navegador só assume a página (`hydrateRoot`).
 - Rota nova: incluir em `scripts/pre-gerar.mjs`. Rota que não existe recebe `casca.html` (vazia) e o React mostra o 404.

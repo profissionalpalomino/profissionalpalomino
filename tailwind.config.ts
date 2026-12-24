@@ -14,9 +14,9 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
-        heading: ['"DM Sans"', 'system-ui', 'sans-serif'],
-        mono: ['"DM Mono"', 'ui-monospace', 'monospace'],
+        sans: ['"Gabarito"', 'system-ui', 'sans-serif'],
+        heading: ['"Gabarito"', 'system-ui', 'sans-serif'],
+        mono: ['"Gabarito"', 'system-ui', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
