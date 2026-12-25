@@ -1,6 +1,9 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 24/12/2026: auditoria geral
+- Bibliotecas com falha conhecida atualizadas. `react-router` e `zod` ficam para uma troca de versão maior.
+
 ## 24/12/2026: portfólio v3, aprovado pelo Rodrigo e publicado
 - Evolução do visual claro (Gabarito, grafite, vermelho só no botão). A home usa telas reais no lugar dos painéis inventados. Código em `src/v3/`; imagens em `public/trabalhos/`.
 - Saíram os depoimentos sem nome; entraram três avaliações públicas do Google (consulta de 27/10/2026).
