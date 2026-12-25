@@ -1,6 +1,10 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 25/12/2026: bibliotecas em versões novas
+- Vite 8, Vitest 5, jsdom 31 e React Router 7. `manualChunks` virou `codeSplitting` no `vite.config.ts`. Saíram `zod`, `@hookform/resolvers` e `@vitejs/plugin-legacy`, que não eram usados.
+- Comparado com a versão no ar em navegador real (390 e 1440 px, três páginas): mesma altura, mesmo texto, nenhum erro novo.
+
 ## 24/12/2026: auditoria geral
 - Bibliotecas com falha conhecida atualizadas. `react-router` e `zod` ficam para uma troca de versão maior.
 
