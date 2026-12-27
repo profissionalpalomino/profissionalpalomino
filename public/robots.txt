@@ -1,4 +1,5 @@
 User-agent: Googlebot
+Disallow: /odontolaf/
 Allow: /
 
 # Miniatura da busca: o Google só pode usar a imagem da marca. As fotos dos modelos
@@ -10,15 +11,19 @@ Allow: /logo.png
 Disallow: /
 
 User-agent: Bingbot
+Disallow: /odontolaf/
 Allow: /
 
 User-agent: Twitterbot
+Disallow: /odontolaf/
 Allow: /
 
 User-agent: facebookexternalhit
+Disallow: /odontolaf/
 Allow: /
 
 User-agent: *
+Disallow: /odontolaf/
 Allow: /
 
 Sitemap: https://palominotech.com.br/sitemap.xml

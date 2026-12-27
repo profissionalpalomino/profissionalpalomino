@@ -1,6 +1,12 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 27/12/2026 (2): proteção contra indexação de `/odontolaf/`
+- `public/robots.txt`: adicionado `Disallow: /odontolaf/` para todos os buscadores.
+- `nginx.conf`: bloco dedicado `location ^~ /odontolaf/` com `X-Robots-Tag: noindex, nofollow, noarchive` e `Referrer-Policy: no-referrer` (cobre inclusive o PDF da proposta sem quebrar o link direto do Dr. André).
+- `public/odontolaf/index.html` e `public/odontolaf/proposta/index.html`: adicionada meta tag `robots` `noindex, nofollow, noarchive` (o `mockup/index.html` já tinha).
+- **Política de deploy na `main`:** mantido deploy automático no push para `main` (conforme regra global de projetos existentes), com gate de `tsc` + `lint` + `vitest` antes de enviar à VPS.
+
 ## 27/12/2026: auditoria de SEO, segurança, limpeza de legado e CI (sem mudança visual)
 - Removidos 16 componentes antigos sem uso em `src/components/` e providers/toasters ociosos em `src/App.tsx` (enxuga o bundle inicial).
 - `src/lib/tracker.ts`: trava singleton para evitar listeners e intervalos duplicados ao navegar entre `/` e `/apps`.
