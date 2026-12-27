@@ -1,6 +1,13 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 27/12/2026: auditoria de SEO, segurança, limpeza de legado e CI (sem mudança visual)
+- Removidos 16 componentes antigos sem uso em `src/components/` e providers/toasters ociosos em `src/App.tsx` (enxuga o bundle inicial).
+- `src/lib/tracker.ts`: trava singleton para evitar listeners e intervalos duplicados ao navegar entre `/` e `/apps`.
+- `scripts/pre-gerar.mjs`, `index.html`, `public/sitemap.xml`, `src/pages/NotFound.tsx`: `<title>`, `description` e tags OG/Twitter específicas para `/apps`, `og:url`/`og:locale`/`og:site_name`, `lastmod` atualizado e página 404 em PT-BR.
+- `nginx.conf`, `public/sw.js` (`v5`), `public/manifest.webmanifest`: HSTS e cabeçalhos repetidos em todos os blocos `location`, SW ignorando `/p/` e `/clientes/` e cacheando só respostas `ok`/`basic`, ícones `any` e `maskable` separados.
+- `src/test/example.test.ts`, `eslint.config.js`, `.github/workflows/deploy.yml`: testes reais de SSR das rotas (`/`, `/apps`, 404), `.tmp/**` ignorado no ESLint e gate de `tsc` + `lint` + `test` no deploy.
+
 ## 25/12/2026: bibliotecas em versões novas
 - Vite 8, Vitest 5, jsdom 31 e React Router 7. `manualChunks` virou `codeSplitting` no `vite.config.ts`. Saíram `zod`, `@hookform/resolvers` e `@vitejs/plugin-legacy`, que não eram usados.
 - Comparado com a versão no ar em navegador real (390 e 1440 px, três páginas): mesma altura, mesmo texto, nenhum erro novo.

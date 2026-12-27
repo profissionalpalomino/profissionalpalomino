@@ -5,9 +5,11 @@ const TRACK_ENDPOINT = "/api/analytics/track";
 
 const SLUG = "palominotech";
 const SITE_NAME = "Palomino Tech (Site Oficial)";
+let trackerIniciado = false;
 
 export function initTracker() {
-  if (typeof window === "undefined") return;
+  if (typeof window === "undefined" || trackerIniciado) return;
+  trackerIniciado = true;
 
   const params = new URLSearchParams(window.location.search);
   const urlRef = params.get("ref") || params.get("origem") || params.get("c") || "";
@@ -28,7 +30,9 @@ export function initTracker() {
     visitas++;
     try {
       localStorage.setItem(visitKey, String(visitas));
-    } catch (e) {}
+    } catch {
+      // Modo privado ou cota cheia: segue sem persistir contagem.
+    }
   }
 
   const device =
@@ -99,7 +103,9 @@ export function initTracker() {
           keepalive: true,
         }).catch(() => {});
       }
-    } catch (e) {}
+    } catch {
+      // Falha silenciosa de telemetria para nunca quebrar a navegacao.
+    }
   }
 
   // Eventos ao confirmar interação humana

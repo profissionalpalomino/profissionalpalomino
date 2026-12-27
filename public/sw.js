@@ -1,5 +1,5 @@
 // Service worker oficial Palomino Tech — permite instalação PWA no Android/Chrome e iOS.
-const CACHE = 'palomino-tech-v4';
+const CACHE = 'palomino-tech-v5';
 
 self.addEventListener('install', () => self.skipWaiting());
 
@@ -18,15 +18,21 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
 
   const url = new URL(request.url);
-  if (url.pathname.startsWith('/api/')) return;
+  if (
+    url.origin !== self.location.origin ||
+    url.pathname.startsWith('/api/') ||
+    url.pathname.startsWith('/p/') ||
+    url.pathname.startsWith('/clientes/')
+  ) {
+    return;
+  }
 
   event.respondWith(
     fetch(request)
       .then((response) => {
-        // Cache apenas respostas válidas da mesma origem
-        if (response.status === 200 && url.origin === location.origin) {
+        if (response.ok && response.type === 'basic') {
           const clone = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, clone));
+          caches.open(CACHE).then((cache) => cache.put(request, clone)).catch(() => {});
         }
         return response;
       })

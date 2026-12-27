@@ -33,9 +33,12 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Instalar dependências e compilar
+      - name: Instalar dependências, validar e compilar
         run: |
           npm ci
+          npx tsc --noEmit
+          npm run lint
+          npm test
           npm run build
           test -f dist/index.html || { echo "::error::build não gerou dist/index.html"; exit 1; }
           test -f dist/manifest.webmanifest || { echo "::error::manifest ausente no dist"; exit 1; }
