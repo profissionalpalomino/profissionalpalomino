@@ -1,6 +1,9 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 28/12/2026: regras do CLAUDE.md viraram ponteiro para o Cérebro
+- O bloco copiado do Cérebro estava velho (cor e regras antigas). Agora o `CLAUDE.md` aponta para o `REGRAS_GLOBAIS.md` e guarda só o que é deste projeto. Nada mudou no app.
+
 ## 27/12/2026 (2): proteção contra indexação de `/odontolaf/`
 - `public/robots.txt`: adicionado `Disallow: /odontolaf/` para todos os buscadores.
 - `nginx.conf`: bloco dedicado `location ^~ /odontolaf/` com `X-Robots-Tag: noindex, nofollow, noarchive` e `Referrer-Policy: no-referrer` (cobre inclusive o PDF da proposta sem quebrar o link direto do Dr. André).
