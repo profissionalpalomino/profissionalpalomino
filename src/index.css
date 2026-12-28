@@ -10,9 +10,8 @@
 }
 
 @layer base {
-  /* Marca v2 "Grafite + Vidro" (DESIGN_SYSTEM.md no Cérebro). Os --pal-* vêm de
-     configs.palominotech.com.br/v2/palomino-tokens.css, importado no index.html; aqui
-     só ficam os equivalentes em HSL que os componentes shadcn esperam. */
+  /* Os --pal-* vêm de public/cores.css, importado no index.html; aqui só ficam os
+     equivalentes em HSL que os componentes shadcn esperam. */
   :root {
     --background: 60 4% 95%;  /* #F3F3F2 */
     --foreground: 0 0% 8%;    /* #141414 */
