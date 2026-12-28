@@ -5,7 +5,7 @@
 - O Cérebro passou a servir só o visual Gabarito em `/v2/palomino-tokens.css`. Este site tem visual próprio (o Rodrigo não quer redesenho), então as cores foram para `public/cores.css`. Comparado com o ar em `/` e `/apps`, 1280 e 390 px: idêntico.
 
 ## 28/12/2026: regras do CLAUDE.md viraram ponteiro para o Cérebro
-- O bloco copiado do Cérebro estava velho (cor e regras antigas). Agora o `CLAUDE.md` aponta para o `REGRAS_GLOBAIS.md` e guarda só o que é deste projeto. Nada mudou no app.
+- O bloco copiado do Cérebro estava velho (cor e regras antigas). Agora o `CLAUDE.md` aponta para o cofre do Obsidian (`anotacoes/Cerebro/REGRAS_GLOBAIS.md`) e guarda só o que é deste projeto. Nada mudou no app.
 
 ## 27/12/2026 (2): proteção contra indexação de `/odontolaf/`
 - `public/robots.txt`: adicionado `Disallow: /odontolaf/` para todos os buscadores.

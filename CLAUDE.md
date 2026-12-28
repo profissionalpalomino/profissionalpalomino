@@ -1,12 +1,12 @@
 <!-- BLOCO PALOMINO — INÍCIO (gerado por scripts/atualizar-bloco-projetos.mjs no Cérebro; não editar à mão) -->
 # Rodrigo, Palomino Tech
 
-As regras de trabalho ficam só no Cérebro, em `REGRAS_GLOBAIS.md`, para não envelhecerem
+As regras de trabalho ficam só no cofre do Obsidian, dentro do Cérebro, para não envelhecerem
 copiadas em cada projeto. No PC elas já chegam carregadas. Em sessão na nuvem ou no celular,
 leia antes de começar:
 
 ```bash
-gh api repos/profissionalpalomino/configs-palomino-tech/contents/REGRAS_GLOBAIS.md -H "Accept: application/vnd.github.raw"
+gh api repos/profissionalpalomino/configs-palomino-tech/contents/anotacoes/Cerebro/REGRAS_GLOBAIS.md -H "Accept: application/vnd.github.raw"
 ```
 
 Se não houver acesso ao Cérebro, o essencial é:
