@@ -39,7 +39,7 @@ export const Quem = () => (
           <li className="entra"><strong>Uma demonstração funcionando</strong>Você mexe nela antes de fechar qualquer coisa.</li>
           <li className="entra"><strong>No ar</strong>Site e agenda costumam sair em poucos dias. Sistema com regra própria leva de 1 a 3 semanas.</li>
         </ol>
-        <a className="link entra" href="https://rodrigo.palominotech.com.br" {...fora}>Conhecer minha trajetória <ArrowUpRight size={18} aria-hidden="true" /></a>
+        <a className="link entra" href="https://rodrigo.palominotech.com.br/pt" {...fora}>Conhecer minha trajetória <ArrowUpRight size={18} aria-hidden="true" /></a>
       </div>
     </div>
   </section>

@@ -1,6 +1,9 @@
 - 08/12/2026, manutenção (pente fino): completado .gitignore padrão (.tmp/, __pycache__/, graphify-out/).
 # SESSION.md
 
+## 30/12/2026: link da trajetória abre em português
+- "Conhecer minha trajetória" aponta para `rodrigo.palominotech.com.br/pt` (antes abria em inglês).
+
 ## 28/12/2026 (2): cores do site guardadas nele mesmo
 - O Cérebro passou a servir só o visual Gabarito em `/v2/palomino-tokens.css`. Este site tem visual próprio (o Rodrigo não quer redesenho), então as cores foram para `public/cores.css`. Comparado com o ar em `/` e `/apps`, 1280 e 390 px: idêntico.
 
